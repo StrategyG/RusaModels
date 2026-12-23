@@ -1,5 +1,15 @@
 # RusaModels
 
+> **Status (2026-12-23):** Part of the [StrategyG](https://github.com/StrategyG)
+> ecosystem. This repository has been dormant since November 2026 (latest
+> `main` commit 2026-11-16) and is a Tier 2 REVIVE candidate. It is **not
+> production-ready**: the RUSA-CPU-16 / RUSA-EDGE-8 profiles below are design
+> targets that are intentionally not deployable until a compatible checkpoint
+> is selected and benchmarked. There is **no LICENSE file yet**, so no rights
+> to use, copy, modify, or distribute this code are granted; the licence
+> decision is still pending with the owner. See `SECURITY.md` and
+> `CONTRIBUTING.md`.
+
 Independent model infrastructure platform for the RusaAi ecosystem.
 
 ## Architecture
